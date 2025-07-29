@@ -1,24 +1,22 @@
 ## ¡Hola, soy Franco Calcia! 👋
 
-🎓 **Técnico Superior en Robótica** | 📚 **Estudiante avanzado de la Tecnicatura Universitaria en Inteligencia Artificial**
+🎓 **Técnico Universitario en Inteligencia Artificial** | 🤖 **Técnico Superior en Robótica** | 📊 **Estudiante de la Licenciatura en Ciencias de Datos**
 
-Soy un apasionado de la tecnología, con formación en **robótica**, **automatización industrial** y **ciencia de datos**.  
-Mi enfoque combina la ingeniería práctica con la inteligencia artificial, desarrollando **soluciones que optimizan procesos reales** mediante software, hardware y machine learning.
+Soy un entusiasta de la tecnología, con formación multidisciplinaria en **inteligencia artificial**, **robótica** y **automatización de procesos**. Me apasiona resolver problemas reales mediante **software, datos y sistemas inteligentes**, combinando análisis, lógica y herramientas modernas de desarrollo.
 
-### 💡 Áreas de especialización:
-- **Automatización y Robótica Industrial:** Desarrollo de sistemas de control, sensorización y mejora de procesos en entornos productivos.
-- **Inteligencia Artificial Aplicada:** Diseño e implementación de modelos predictivos, clasificación y análisis de datos industriales.
-- **Desarrollo de Soluciones Tecnológicas:** Creación de aplicaciones web (Flask), visualizaciones dinámicas (como PowerBI, LookerStudio), sistemas de integración hardware-software (ESP32, Raspberry Pi), entre otras.
+### 💡 Áreas de enfoque:
+- **Machine Learning & AI aplicada:** Modelos de clasificación, regresión, predicción y procesamiento de datos con Python.
+- **Automatización & sistemas embebidos:** Proyectos con ESP32, sensores, controladores e integración hardware-software.
+- **Desarrollo de soluciones prácticas:** Aplicaciones web con Flask y Streamlit, APIs con FastAPI, visualizaciones con Power BI / Looker Studio.
 
 ### 🚀 Actualmente trabajando en:
-- Automatización de procesos en la industria alimenticia (control de producción, registro de eventos, optimización de tiempos).
-- Desarrollo de proyectos personales en visión por computadora, machine learning y aplicaciones de análisis de datos.
-- Formación continua en inteligencia artificial, ciencia de datos y nuevas tecnologías de automatización.
+- Automatización y digitalización de procesos en entornos productivos.
+- Proyectos personales de machine learning, visión por computadora, análisis predictivo y herramientas con enfoque en eficiencia.
+- Capacitación continua en herramientas técnologicas y nuevas metodologías.  
 
 ### 🌐 ¡Conectemos!
 [LinkedIn](https://www.linkedin.com/in/francocalcia/)
 
 ---
 
-🔧 Siempre abierto a **colaborar en proyectos**, **intercambiar ideas** y **enfrentar nuevos desafíos tecnológicos**.
-
+🔧 Siempre abierto a colaborar, aprender y aportar en proyectos tecnológicos que generen impacto en cualquier rubro.
