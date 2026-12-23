@@ -1,6 +1,6 @@
 ## ¡Hola, soy Franco Calcia! 👋
 
-🎓 **Técnico Universitario en Inteligencia Artificial** | 🤖 **Técnico Superior en Robótica** | 📊 **Estudiante de la Licenciatura en Ciencias de Datos**
+| 🎓 **Licenciado en Ciencias de Datos** | 🎓 **Técnico Universitario en Inteligencia Artificial** | 🤖 **Técnico Superior en Robótica**
 
 Soy un entusiasta de la tecnología, con formación multidisciplinaria en **inteligencia artificial**, **robótica** y **automatización de procesos**. Me apasiona resolver problemas reales mediante **software, datos y sistemas inteligentes**, combinando análisis, lógica y herramientas modernas de desarrollo.
 
